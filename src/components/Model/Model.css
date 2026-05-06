@@ -1,0 +1,108 @@
+/* Modal - Lavender theme */
+.model-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(46, 26, 71, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.model-content {
+  background: #e5dcf5;
+  padding: 24px;
+  border-radius: 16px;
+  min-width: 320px;
+  max-width: 90vw;
+  box-shadow: 0 25px 50px -12px rgba(46, 26, 71, 0.25);
+  color: #1F1F2E;
+}
+
+.model-content p {
+  color: #1F1F2E;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+}
+
+.model-content form {
+  margin-top: 16px;
+}
+
+.model-content input[type="text"],
+.model-content input[type="file"] {
+  width: 100%;
+  padding: 12px 16px;
+  margin-top: 8px;
+  border: 2px solid rgba(91, 60, 196, 0.25);
+  border-radius: 12px;
+  font-size: 1rem;
+  color: #1F1F2E;
+  background: #f0ebf9;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.model-content input[type="text"]:focus {
+  border-color: #5B3CC4;
+  box-shadow: 0 0 0 3px rgba(91, 60, 196, 0.15);
+}
+
+.model-content input[type="text"]::placeholder {
+  color: #6b6b7e;
+}
+
+.model-content input[type="file"] {
+  background: #e5dcf5;
+  border: 2px dashed rgba(91, 60, 196, 0.35);
+}
+
+.model-content input[type="file"]:hover {
+  border-color: #5B3CC4;
+  background: rgba(91, 60, 196, 0.08);
+}
+
+/* Buttons - white bg, hover purple */
+.model-content button {
+  padding: 10px 20px;
+  margin: 8px 8px 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 2px 8px rgba(46, 26, 71, 0.12);
+}
+
+.model-content button[type="submit"] {
+  background: #f0ebf9;
+  color: #2E1A47;
+}
+
+.model-content button[type="submit"]:hover {
+  background: #5B3CC4;
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(91, 60, 196, 0.35);
+}
+
+.model-content button[type="button"] {
+  background: #f0ebf9;
+  color: #2E1A47;
+  border: 2px solid rgba(91, 60, 196, 0.25);
+}
+
+.model-content button[type="button"]:hover {
+  background: #5B3CC4;
+  color: #FFFFFF;
+  border-color: #5B3CC4;
+}
+
+.model-content .notes-status {
+  font-size: 0.9rem;
+  color: #4a4a5e;
+  margin: 8px 0;
+}

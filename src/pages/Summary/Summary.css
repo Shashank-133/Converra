@@ -1,0 +1,33 @@
+.summary-page {
+  min-height: 100vh;
+  background: #c5ace6;
+  color: #1F1F2E;
+}
+
+.summary-page a {
+  color: #5B3CC4;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.summary-page a:hover {
+  color: #2E1A47;
+}
+
+.summary-page .btn-download {
+  background: #f0ebf9;
+  color: #2E1A47;
+  border: 2px solid rgba(91, 60, 196, 0.25);
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(46, 26, 71, 0.08);
+}
+
+.summary-page .btn-download:hover {
+  background: #5B3CC4;
+  color: #FFFFFF;
+  border-color: #5B3CC4;
+}

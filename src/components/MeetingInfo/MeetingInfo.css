@@ -1,0 +1,116 @@
+.meeting-info-block {
+  position: absolute;
+  bottom: 5.5rem;
+  left: 42vw;
+  background: #e5dcf5;
+  border-radius: 12px;
+  border: 2px solid rgba(91, 60, 196, 0.25);
+  padding: 20px;
+  width: 310px;
+  z-index: 10;
+  box-shadow: 0 10px 40px -10px rgba(46, 26, 71, 0.2);
+  color: #1F1F2E;
+}
+
+@media (max-width: 768px) {
+  .meeting-info-block {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+  }
+}
+
+.meeting-info-block .meeting-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.meeting-info-block .meeting-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1F1F2E;
+}
+
+.meeting-info-block .meeting-header .icon {
+  cursor: pointer;
+  font-size: 20px;
+  color: #4a4a5e;
+}
+
+.meeting-info-block .add-people-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0ebf9;
+  color: #2E1A47;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 12px;
+  outline: none;
+  border: 2px solid rgba(91, 60, 196, 0.25);
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(46, 26, 71, 0.08);
+}
+
+.meeting-info-block .add-people-btn:hover {
+  background: #5B3CC4;
+  color: #FFFFFF;
+  border-color: #5B3CC4;
+}
+
+.meeting-info-block .add-people-btn .icon {
+  font-size: 12px;
+  margin-right: 10px;
+}
+
+.meeting-info-block .info-text {
+  font-size: 14px;
+  color: #4a4a5e;
+}
+
+.meeting-info-block .meet-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #e5dcf5;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+
+.meeting-info-block .meet-link span {
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  background: none;
+  flex: 1;
+  color: #1F1F2E;
+}
+
+.meeting-info-block .meet-link .icon {
+  cursor: pointer;
+  color: #5B3CC4;
+}
+
+.meeting-info-block .permission-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meeting-info-block .permission-text .icon {
+  color: #5B3CC4;
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.meeting-info-block .small-text {
+  font-size: 13px;
+  color: #4a4a5e;
+}

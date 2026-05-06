@@ -1,0 +1,73 @@
+.pageWrapper {
+  position: relative;
+  min-height: 100vh;
+  background: #c5ace6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.pageWrapper .notfound {
+  max-width: 767px;
+  width: 100%;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.pageWrapper .notfound404 {
+  position: relative;
+  height: 180px;
+  margin-bottom: 20px;
+}
+
+.pageWrapper .notfound404 h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 120px;
+  font-weight: 900;
+  margin: 0;
+  color: #5B3CC4;
+  letter-spacing: -4px;
+}
+
+.pageWrapper .notfound404 h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1F1F2E;
+  margin: 20px 0;
+}
+
+.pageWrapper a {
+  margin-top: 2rem;
+  font-family: 'Montserrat', sans-serif;
+  display: inline-block;
+  text-decoration: none;
+  background: #f0ebf9;
+  color: #2E1A47;
+  border: 2px solid rgba(91, 60, 196, 0.25);
+  padding: 12px 32px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(46, 26, 71, 0.12);
+}
+
+.pageWrapper a:hover {
+  background: #5B3CC4;
+  color: #FFFFFF;
+  border-color: #5B3CC4;
+}
+
+@media only screen and (max-width: 767px) {
+  .pageWrapper .notfound404 h2 {
+    font-size: 22px;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .pageWrapper .notfound404 h1 {
+    font-size: 80px;
+  }
+}

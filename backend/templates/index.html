@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converra Backend</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .status {
+            background: #e8f5e8;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .endpoints {
+            background: #f0f8ff;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .endpoint {
+            margin: 5px 0;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Converra Backend Server</h1>
+        
+        <div class="status">
+            <h3>✅ Server Status: Running</h3>
+            <p>Flask backend is successfully running and ready to serve API requests.</p>
+        </div>
+
+        <div class="endpoints">
+            <h3>📡 Available Endpoints:</h3>
+            <div class="endpoint">GET  / - Backend Home (this page)</div>
+            <div class="endpoint">POST /api/summary - Generate structured meeting summary</div>
+            <div class="endpoint">GET  /api/summary/health - Check AI service status</div>
+            <div class="endpoint">GET  /api/summary/demo - Get demo summary data</div>
+        </div>
+
+        <div style="margin-top: 30px; text-align: center; color: #666;">
+            <p><strong>Frontend should be running on:</strong> <a href="http://localhost:3000">http://localhost:3000</a></p>
+            <p><strong>Backend API:</strong> <a href="http://localhost:5000">http://localhost:5000</a></p>
+        </div>
+    </div>
+</body>
+</html>

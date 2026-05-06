@@ -1,0 +1,11 @@
+flask==2.3.3
+flask-cors==4.0.0
+requests==2.31.0
+dataclasses-json==0.6.1
+python-dotenv==1.0.0
+pyautogui==0.9.54
+opencv-python==4.8.1.78
+numpy==1.23.5
+# moviepy==1.0.3  # Temporarily disabled for testing
+# pyaudio==0.2.11  # Temporarily disabled for testing
+wave==0.0.2

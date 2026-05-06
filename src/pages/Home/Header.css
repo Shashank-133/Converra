@@ -1,0 +1,45 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 20px 0;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.header .logo p {
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.head-icon {
+  transform-origin: 0px;
+  animation: rotateAnim 0.4s ease-in-out;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+  padding: 10px;
+  border-radius: 10px;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.head-icon:hover {
+  color: #3b82f6;
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.head-icon .rotate {
+  font-size: 1.25rem;
+}
+
+.head-icon:hover .rotate {
+  animation: rotateAnim 0.4s ease-in-out;
+}
